@@ -1,0 +1,6 @@
+{
+  "name": "Create your WhatsApp bot",
+  "description": "Website Create your WhatsApp bot by:Bonzz — Kelola Sender Bot dengan Pairing Code atau QR Code, upload project ZIP perintah bot, dan monitor status bot secara real-time 24 jam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
